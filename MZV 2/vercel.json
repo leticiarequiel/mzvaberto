@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/yt",
+      "destination": "/?utm_source=youtube&utm_medium=video&utm_campaign=organico",
+      "permanent": false
+    }
+  ]
+}
